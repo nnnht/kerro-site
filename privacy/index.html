@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Kerro · Privacy</title>
+<meta name="description" content="How Kerro, and the Kerro app, handle personal data: what is collected, why, where it goes, how long it is kept and how to ask about it or have it deleted.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%235b5bd6'/%3E%3Cstop offset='1' stop-color='%238b7cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M11.5 8.5v15M11.5 17l9-8.5M14.6 14l6.4 9.5' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: 'Geist'; font-weight: 100 900; font-style: normal; font-display: swap; src: url(../fonts/geist-latin-wght-normal.woff2) format('woff2'); }
+:root { --text: #0e1525; --body: #4a5568; --muted: #6b7689; --line: #e6eaf1; --soft: #f5f7fb; --blue: #5b5bd6; --cyan: #8b7cf6;
+  --font: 'Geist', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--text); font-family: var(--font); font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+a { color: var(--blue); }
+:focus-visible { outline: 3px solid rgba(91, 91, 214, 0.5); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; min-height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 650; font-size: 19px; letter-spacing: -0.03em; }
+.mark { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--blue), var(--cyan)); display: grid; place-items: center; }
+.mark svg { width: 15px; height: 15px; display: block; }
+main { padding: 40px 0 24px; }
+h1 { margin: 0 0 6px; font-size: 34px; line-height: 1.2; letter-spacing: -0.03em; }
+h2 { margin: 40px 0 10px; font-size: 22px; line-height: 1.3; letter-spacing: -0.02em; }
+h3 { margin: 24px 0 6px; font-size: 17px; }
+p, ul { margin: 0 0 14px; color: var(--body); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+strong { color: var(--text); font-weight: 600; }
+.lead { font-size: 18px; color: var(--body); }
+.when { color: var(--muted); font-size: 15px; margin-bottom: 26px; }
+.box { background: var(--soft); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin: 18px 0; }
+.box p:last-child { margin-bottom: 0; }
+.table { overflow-x: auto; margin: 8px 0 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); color: var(--body); }
+th { color: var(--text); font-weight: 600; }
+footer { margin-top: 48px; padding: 24px 0 40px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); }
+footer p { color: var(--muted); margin: 0 0 6px; }
+footer a { color: var(--muted); }
+@media (max-width: 560px) { h1 { font-size: 28px; } body { font-size: 16.5px; } th, td { padding: 8px 6px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M5 3v12M5 10l7-7M7.4 7.6L13 15" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Kerro</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>Privacy</h1>
+    <p class="when">Last changed 22 December 2026</p>
+
+    <p class="lead">Kerro is a job system for trade firms, used on the web and through the Kerro app for Android and iPhone. This page says what personal data it handles, why, where it goes, how long it is kept, and how to ask about it or have it deleted.</p>
+
+    <h2 id="who">Who is responsible</h2>
+    <p>Kerro is made by <strong>KERRO LTD</strong>, a company registered in England and Wales, company number 17621186. You can write to us at <a href="mailto:hello@kerro.co.uk">hello@kerro.co.uk</a>.</p>
+    <div class="box">
+      <p><strong>If you use Kerro at work, your firm decides about your data.</strong> Your firm chose Kerro and decides what it is used for; in data protection law your firm is the controller and KERRO LTD is its processor, working only on your firm's instructions under a written agreement. Questions about your records - and requests to see, correct or delete them - go to your firm first. We help your firm answer them.</p>
+    </div>
+    <p>KERRO LTD decides for itself (it is the controller) only for: this website, mail you send us, and the totals described under <a href="#improving">How we improve Kerro</a>.</p>
+
+    <h2 id="what">What Kerro holds, and why</h2>
+    <p>What your firm puts into its Kerro, to run its jobs: drawings, documents, mail and messages it connects, figures read from them, and the records its people keep - progress, variations, timesheets, safety records, photos and notes - and, where your firm walks its sites with a 360 camera, the pictures of each walk, with faces blurred. These may name you or show you. Which of them you can open is set by your firm, account by account.</p>
+    <p>About you as a user:</p>
+    <ul>
+      <li><strong>Your account</strong> - your name, the e-mail address or mobile number you sign in with, what your account may open, and when you signed in on which phone or computer.</li>
+      <li><strong>What you do in Kerro</strong> - the records you make or change, with your name and the time, kept in your firm's audit trail; questions you ask Kerro's assistant and its answers.</li>
+      <li><strong>Messages</strong> - what you write, send or say in your firm's own chat groups and direct messages in Kerro.</li>
+      <li><strong>How often screens are used</strong> - counts of how many times each screen was opened, per account and day, with nothing of what was on it.</li>
+    </ul>
+
+    <h2 id="app">The Kerro app on your phone</h2>
+    <p>The app uses the phone only for what you start, and only for your firm's own Kerro:</p>
+    <ul>
+      <li><strong>Location.</strong> Read when you press Clock in or Clock out, to find your job: the position is compared with your firm's sites and then dropped. If your firm turns it on, the app also sends where the phone is every few minutes <em>while you are clocked in</em>, from your clock-in to your clock-out and never at any other time; the phone shows a notice the whole time, and you see on your own screen that it is on. These positions are shown only to the people at your firm who keep that job's timesheets, each look recorded. The app asks only for the "while using the app" permission - never "Always".</li>
+      <li><strong>Camera and photos.</strong> To scan your firm's sign-in code and for the photos you choose to add or send. Before a photo is kept, its location and device details are removed. Where your firm asks for one, a photo of you as you clock in, looked at by a person and never compared with a face.</li>
+      <li><strong>Microphone.</strong> Only while you press a microphone button, or while you record a meeting or a site walk you started - after saying aloud to everyone present that it is recorded. What is said is written out; a site walk's sound is deleted once it is.</li>
+      <li><strong>Fingerprint or face.</strong> If you choose to open the app with your phone's lock, the phone checks it and tells the app only yes or no. Nothing of your finger or face reaches the app, your firm or us.</li>
+      <li><strong>Notices.</strong> To tell you of a new message while the app is closed, the phone's notice address is kept, and the notice passes through your phone's own notification service. On Android the notice's words are locked with a key only your phone holds; on an iPhone the notice says only "Kerro - New message".</li>
+      <li><strong>The phone itself.</strong> A random name the app gives itself once, so your firm's office is told the first time you clock in from a new phone - never a hardware or advertising identifier; and, while your firm follows phones, how full the battery is at clock-in and clock-out, to see what following costs a phone.</li>
+    </ul>
+    <p>No advertising, no selling of data, no tracking across other companies' apps or websites, and no model is trained on your firm's data.</p>
+
+    <h2 id="where">Where it goes</h2>
+    <p>Your firm's Kerro runs on a server in the United Kingdom, apart from every other firm's data. A small number of providers help run it, each processing data only for it, under a written agreement:</p>
+    <div class="table">
+      <table>
+        <thead><tr><th>What they do</th><th>Where</th></tr></thead>
+        <tbody>
+          <tr><td>The server your firm's Kerro runs on</td><td>United Kingdom</td></tr>
+          <tr><td>The open models that read documents and answer questions; speech written out; search over documents</td><td>European Union</td></tr>
+          <tr><td>An encrypted copy of the nightly backup, which the provider cannot read</td><td>European Union</td></tr>
+          <tr><td>Sending sign-in mail (invites and password links)</td><td>European Union</td></tr>
+          <tr><td>Your phone's own notification service, for notices while the app is closed</td><td>May be outside the UK</td></tr>
+          <tr><td>Serving this website, which sets no cookies</td><td>May be outside the UK</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Your firm's documents and records are not sent outside the UK and the European Union. Where a notice or a visit to this website passes outside them, it is under the safeguards the law requires. The providers are named in the agreement each firm signs with us, and your firm is told before one changes.</p>
+    <p>To bill your firm for Kerro, a payment service holds your firm's name, the billing contact's name and e-mail, and the payment details your firm gives it directly - we never see a card or bank account number. This is our own record of our customer, not your firm's data, and it may be held outside the UK under the safeguards the law requires. Your firm's documents and records never go to it.</p>
+
+    <h2 id="kept">How long it is kept</h2>
+    <p>Your firm's records are kept while your firm uses Kerro, and then returned or deleted as its agreement with us says. Some things go by themselves sooner:</p>
+    <ul>
+      <li>Where a phone was while clocked in, and clock-in photos: 90 days.</li>
+      <li>Conversations with Kerro's assistant, and meeting recordings: 90 days.</li>
+      <li>Screen counts per account: 31 days, then only totals with no account in them.</li>
+      <li>Records of sign-in mail sent, and notices once read: 90 days.</li>
+      <li>Mail your firm marked as not needed: 30 days.</li>
+      <li>A download of all your firm's records: 7 days after it is ready.</li>
+      <li>Pictures sent with a problem report: 180 days after the report is closed.</li>
+      <li>A mobile number on a person: until that person is marked as left.</li>
+      <li>Messages in your firm's chat groups and direct messages: six years, like its other business correspondence.</li>
+      <li>A 360 camera's original video, with faces not blurred: kept away from the job's records, never shown in Kerro, and deleted 12 months after your firm marks the job completed.</li>
+    </ul>
+    <p>Backups age out within 8 weeks after that. Your firm may keep other records - hours worked, pay, safety records - for as long as the law asks it to.</p>
+
+    <h2 id="improving">How we improve Kerro</h2>
+    <p>To see which parts of Kerro are used and where people get stuck, KERRO LTD receives totals only - how many times a screen was used and by how many accounts - never which account, and never anything that was on the screen. A firm can ask us to switch this counting off. If you send us a problem or an idea from the app, we read what you chose to send.</p>
+    <p>Kerro's support staff can look at a firm's records only to fix something for that firm, one case at a time with a stated reason; every look is shown to the firm's owners.</p>
+
+    <h2 id="rights">Your rights, and deleting your account</h2>
+    <p>You may ask to see the data held about you, to have it corrected or deleted, or object to how it is used. Ask your firm: it can download everything Kerro holds about you in one go. If you cannot reach your firm, write to us and we will pass it on.</p>
+    <p>To delete your Kerro account, see <a href="/delete-account/">Deleting your Kerro account</a>.</p>
+    <p>If you are unhappy with how your data is handled, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</p>
+
+    <h2 id="website">This website</h2>
+    <p>This website sets no cookies, measures nothing and loads nothing from anyone else. Like any website, the service that serves it sees your internet address when you visit. Kerro is made for people at work and not meant for children.</p>
+
+    <h2 id="changes">Changes</h2>
+    <p>If this page changes, the date at the top changes with it. A change to who processes your firm's data is told to your firm before it happens.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 KERRO LTD · Registered in England and Wales, company number 17621186</p>
+    <p><a href="/">Kerro</a> · <a href="/delete-account/">Deleting your account</a> · <a href="mailto:hello@kerro.co.uk">hello@kerro.co.uk</a></p>
+  </div>
+</footer>
+</body>
+</html>
